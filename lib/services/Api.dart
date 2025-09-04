@@ -3,6 +3,8 @@ import 'package:news_app/common/constants.dart';
 
 class ApiService {
   var client = http.Client();
+  // Ensure API_BASE_URL does not include a custom port, only use standard HTTPS.
+  // Example: "https://newsapi.org/v2"
   String endpoint = Constants.API_BASE_URL + Constants.API_PREFIX;
   String apiKey = Constants.API_KEY;
 
